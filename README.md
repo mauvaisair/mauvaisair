@@ -1,3 +1,3 @@
 ## Elisabeth Mauvaisair
 
-### Web/UI, graphic and creative systems designer & UX/Brand strategis
+### Web/UI, graphic and creative systems designer & UX/Brand strategist
